@@ -1,0 +1,5 @@
+git init__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
